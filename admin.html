@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stackly Admin Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Orange theme styling for Logout button */
+        .sidebar ul li.logout-btn:hover {
+            background-color: rgba(255, 115, 0, 0.2) !important;
+            color: #ff7300 !important;
+        }
+        .sidebar ul li.logout-btn:hover svg {
+            stroke: #ff7300 !important;
+        }
+        /* Style for the clean user name & email inputs */
+        .profile-updater {
+            background: #f4f6f9;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        .profile-updater input {
+            padding: 8px 12px;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+            font-family: 'Poppins', sans-serif;
+        }
+        .profile-updater button {
+            background: #1e1e2d;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .profile-updater button:hover {
+            background: #ff7300;
+        }
+    </style>
+</head>
+<body class="admin-body">
+
+<div class="admin-container">
+    <div class="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo" style="padding: 0; color: white; text-decoration: none; display: flex; align-items: center; gap: 10px;">
+                <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M4 19L16 25L28 19V23L16 29L4 23V19Z" fill="white" />
+                    <path d="M4 12L16 18L28 12V16L16 22L4 16V12Z" fill="white" opacity="0.7" />
+                    <path d="M16 2L28 8L16 14L4 8L16 2Z" fill="white" opacity="0.4" />
+                </svg>
+                <span style="color: white; font-weight: 800;">STACKLY</span>
+            </a>
+        </div>
+        <ul>
+            <li class="active-tab-link" id="tab-dashboard" onclick="changeTab('dashboard')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+                <span>Dashboard</span>
+            </li>
+            <li id="tab-orders" onclick="changeTab('orders')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                <span>Orders</span>
+            </li>
+            <li id="tab-users" onclick="changeTab('users')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                <span>Users</span>
+            </li>
+            <li id="tab-foods" onclick="changeTab('foods')">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line></svg>
+                <span>Food Items</span>
+            </li>
+            <li class="logout-btn" onclick="logout()" style="margin-top: auto;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+                <span>Logout</span>
+            </li>
+        </ul>
+    </div>
+
+    <div class="main fade-in">
+        <header class="admin-header" style="justify-content: flex-end;">
+            <div class="user-profile">
+                <a href="index.html" style="margin-right: 20px; color: #b5b5c3; text-decoration: none; font-weight: 500; font-size: 14px;">View Site</a>
+                <div style="text-align: right;">
+                    <div id="display-admin-name" style="font-weight: 600; font-size: 14px;"></div>
+                    <div id="display-admin-email" style="font-size: 12px; color: #b5b5c3;"></div>
+                </div>
+            </div>
+        </header>
+
+        <div class="admin-content">
+            
+            <div class="profile-updater">
+                
+            </div>
+
+            <div id="dynamic-content">
+                </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Templates Container for content tabs
+    const contentTemplates = {
+        dashboard: `
+            <h1 style="margin-bottom: 30px; font-weight: 700; color: #1e1e2d;">Dashboard Overview</h1>
+            <div class="stats-cards">
+                <div class="stat-card reveal">
+                    <div class="stat-info"><h3>Total Orders</h3><div class="value">1,245</div></div>
+                    <div class="stat-icon icon-blue"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><rect x="8" y="2" width="8" height="4" rx="1" ry="1"></rect></svg></div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-info"><h3>Total Users</h3><div class="value">540</div></div>
+                    <div class="stat-icon icon-purple"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-info"><h3>Restaurants</h3><div class="value">120</div></div>
+                    <div class="stat-icon icon-orange"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></div>
+                </div>
+                <div class="stat-card reveal">
+                    <div class="stat-info"><h3>Total Revenue</h3><div class="value">₹2,45,000</div></div>
+                    <div class="stat-icon icon-green"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"></path><path d="M12 18V6"></path></svg></div>
+                </div>
+            </div>
+            <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 25px; margin-bottom: 40px; margin-top:30px;">
+                <div class="table-container">
+                    <h2 style="margin-bottom: 20px;">Sales Trend (This Week)</h2>
+                    <div style="display: flex; align-items: flex-end; justify-content: space-between; height: 150px; padding-bottom: 20px; border-bottom: 1px solid #eee;">
+                        <div style="height: 40%; width: 30px; background: #e1f0ff; border-radius: 4px; position:relative;"><span style="position:absolute; bottom:-25px; left:0; font-size:10px; color:#b5b5c3;">Mon</span></div>
+                        <div style="height: 65%; width: 30px; background: #e1f0ff; border-radius: 4px; position:relative;"><span style="position:absolute; bottom:-25px; left:0; font-size:10px; color:#b5b5c3;">Tue</span></div>
+                        <div style="height: 55%; width: 30px; background: #e1f0ff; border-radius: 4px; position:relative;"><span style="position:absolute; bottom:-25px; left:0; font-size:10px; color:#b5b5c3;">Wed</span></div>
+                        <div style="height: 85%; width: 30px; background: #009ef7; border-radius: 4px; position:relative;"><span style="position:absolute; bottom:-25px; left:0; font-size:10px; color:#b5b5c3;">Thu</span></div>
+                        <div style="height: 70%; width: 30px; background: #e1f0ff; border-radius: 4px; position:relative;"><span style="position:absolute; bottom:-25px; left:0; font-size:10px; color:#b5b5c3;">Fri</span></div>
+                        <div style="height: 95%; width: 30px; background: #e1f0ff; border-radius: 4px; position:relative;"><span style="position:absolute; bottom:-25px; left:0; font-size:10px; color:#b5b5c3;">Sat</span></div>
+                        <div style="height: 60%; width: 30px; background: #e1f0ff; border-radius: 4px; position:relative;"><span style="position:absolute; bottom:-25px; left:0; font-size:10px; color:#b5b5c3;">Sun</span></div>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <h2 style="margin-bottom: 20px;">Top Dishes</h2>
+                    <ul style="list-style:none; padding:0; margin:0;">
+                        <li style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; font-size:14px;"><span>1. Chicken Biryani</span><strong style="color:#50cd89;">45%</strong></li>
+                        <li style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; font-size:14px;"><span>2. Margherita Pizza</span><strong>28%</strong></li>
+                        <li style="display:flex; justify-content:space-between; align-items:center; margin-bottom:15px; font-size:14px;"><span>3. Veg Burger</span><strong>15%</strong></li>
+                    </ul>
+                </div>
+            </div>
+        `,
+        orders: `
+            <h1 style="margin-bottom: 30px; font-weight: 700; color: #1e1e2d;">Orders Management</h1>
+            <div class="table-container">
+                <h2 style="margin-bottom: 20px;">All Incoming Orders</h2>
+                <table class="admin-table">
+                    <thead>
+                        <tr><th>Order ID</th><th>Customer</th><th>Food Item</th><th>Price</th><th>Status</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>#1001</strong></td><td>Rahul Sharma</td><td>Chicken Biryani</td><td>₹220</td><td><span class="status-badge status-delivered" style="background:#e8fff3; color:#50cd89; padding:4px 8px; border-radius:4px;">Delivered</span></td></tr>
+                        <tr><td><strong>#1002</strong></td><td>Priya Gupta</td><td>Pepperoni Pizza</td><td>₹180</td><td><span class="status-badge status-preparing" style="background:#fff8dd; color:#ffc700; padding:4px 8px; border-radius:4px;">Preparing</span></td></tr>
+                        <tr><td><strong>#1003</strong></td><td>Arjun Kumar</td><td>Cheeseburger</td><td>₹120</td><td><span class="status-badge status-ontheway" style="background:#eeeaff; color:#7239ea; padding:4px 8px; border-radius:4px;">On The Way</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        `,
+        users: `
+            <h1 style="margin-bottom: 30px; font-weight: 700; color: #1e1e2d;">Registered Users</h1>
+            <div class="table-container">
+                <table class="admin-table">
+                    <thead>
+                        <tr><th>User ID</th><th>Full Name</th><th>Email Identity</th><th>Role</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><strong>USR-902</strong></td><td>Rahul Sharma</td><td>rahul@example.com</td><td>Customer</td></tr>
+                        <tr><td><strong>USR-441</strong></td><td>Priya Gupta</td><td>priya@example.com</td><td>Customer</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        `,
+        foods: `
+            <h1 style="margin-bottom: 30px; font-weight: 700; color: #1e1e2d;">Food Items Catalog</h1>
+            <div style="display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap:20px;">
+                <div class="table-container" style="text-align:center;">
+                    <div style="font-size:40px;">🍗</div>
+                    <h3>Chicken Biryani</h3>
+                    <p style="color:#009ef7; font-weight:600;">₹220</p>
+                </div>
+                <div class="table-container" style="text-align:center;">
+                    <div style="font-size:40px;">🍕</div>
+                    <h3>Margherita Pizza</h3>
+                    <p style="color:#009ef7; font-weight:600;">₹180</p>
+                </div>
+            </div>
+        `
+    };
+
+    // Load Dashboard Content View on Init
+    window.onload = function() {
+        changeTab('dashboard');
+    };
+
+    // Tab switcher dynamic system
+    function changeTab(tabKey) {
+        document.querySelectorAll('.sidebar ul li').forEach(li => {
+            li.style.backgroundColor = '';
+            li.style.color = '';
+        });
+
+        const targetedListItem = document.getElementById(`tab-${tabKey}`);
+        if(targetedListItem) {
+            targetedListItem.style.backgroundColor = 'rgba(255,255,255,0.1)';
+            targetedListItem.style.color = '#ffffff';
+        }
+
+        document.getElementById('dynamic-content').innerHTML = contentTemplates[tabKey];
+    }
+
+    // Live update profile header info panel
+    function updateProfileHeader() {
+        const nameVal = document.getElementById('input-name').value;
+        const emailVal = document.getElementById('input-email').value;
+
+        if(nameVal.trim() !== "") {
+            document.getElementById('display-admin-name').innerText = nameVal;
+        }
+        if(emailVal.trim() !== "") {
+            document.getElementById('display-admin-email').innerText = emailVal;
+        }
+    }
+
+    // Redirects to standard local index file configuration on user exit confirmation
+    function logout() {
+        if(confirm("Are you sure you want to logout?")) {
+            window.location.href = "index.html";
+        }
+    }
+</script>
+
+</body>
+</html>

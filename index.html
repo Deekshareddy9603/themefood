@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Delivery</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Relief:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Original+Surfer&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Original+Surfer&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amarante&family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Original+Surfer&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../assets/vendor/aos/dist/aos.css" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+        integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+        integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+
+    <!-- Header -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <div class="logo">
+                <a href=""><img src="logo-removebg-preview.webp" alt=" Logo"></a>
+            </div>
+
+            <nav class="nav-menu">
+                <div class="mobile-menu-logo">
+                    <a href=""><img src="./Screenshot 2026-05-28 121435.webp" alt="logo"></a>
+                </div>
+                  
+                <ul>
+                    <div class="dropdown">
+                        <li><a href="./index.html">Home</a></li>
+                    </div>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./menu.html">Menu</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    <div class="nav-btn">
+                        <a href="./login.html" class="login-btn">Login</a>
+                    </div>
+
+                </ul>
+            </nav>
+
+
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- section main -->
+
+    <section class="hero">
+        <div class="hero-slider">
+
+            <div class="slide active" style="background-image: url('main1.webp');">
+                <div class="hero-content">
+                    <p data-aos="zoom-in">Spicy Dinner</p>
+                    <h1 data-aos="zoom-in">Hot & Spicy Chicken Varieties</h1>
+                    <h3">Where Spice Meets Perfection...
+                        A Fiery Feast for True Food Lovers</h3>
+
+                </div>
+            </div>
+
+            <div class="slide" style="background-image: url('./main2.webp');">
+                <div class="hero-content">
+                    <p data-aos="zoom-in">Fresh & Organic</p>
+                    <h1 data-aos="zoom-in">Healthy food made with love</h1>
+                    <h3> where food is more than just sustenance—it is a shared 
+                    experience and a celebration of diverse cultures. Our mission 
+                    is to inspire everyday home cooks to discover the joy of cooking
+                     by providing tested, reliable recipes that balance convenience
+                      with exceptional flavour.</h3>
+                </div>
+            </div>
+
+            <div class="slide" style="background-image: url('main3.webp');">
+                <div class="hero-content">
+                    <p data-aos="zoom-in">Luxury Dining</p>
+                    <h1 data-aos="zoom-in">Where flavor meets elegance</h1>
+                    <h3>Experience the vibrant flavors of freshly sourced, 
+                    seasonal ingredients expertly crafted into comforting, artisan meals.
+                     Whether you are craving a hearty, slow-roasted classic or a zesty, 
+                     plant-based innovation, every bite is designed to delight your senses.</h3>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Dots -->
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+    </section>
+
+
+
+    <!-- section popular dish -->
+
+   <section class="popular-dishes" id="dish">
+    <h2 class="section-title" data-aos="zoom-in"><span class="span">Popular Dishes Of</span><br>Our Menu</h2>
+
+    <div class="dishes-wrapper" style="position: relative; display: flex; align-items: center; width: 100%;">
+        
+        <button class="slider-arrow prev-btn" onclick="scrollSlider(-1)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+        </button>
+
+        <div class="dishes-scroll" id="popularDishesContainer">
+            
+            <div class="dish-card" data-aos="zoom-in">
+                <img src="grill.webp" alt="Dish 1">
+                <div class="overlay">
+                    <h3>Grilled Chicken</h3>
+                    <a href="./error.html"><button>Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="dish-card" data-aos="zoom-in">
+                <img src="./pizza.webp" alt="Dish 2">
+                <div class="overlay">
+                    <h3>Veg Pizza</h3>
+                    <a href="./error.html"><button>Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="dish-card" data-aos="zoom-in">
+                <img src="./burger.webp" alt="Dish 3">
+                <div class="overlay">
+                    <h3>Burger Combo</h3>
+                    <a href="./error.html"><button>Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="dish-card" data-aos="zoom-in">
+                <img src="./pasta.webp" alt="Dish 4">
+                <div class="overlay">
+                    <h3>Pasta Delight</h3>
+                    <a href="./error.html"><button>Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="dish-card" data-aos="zoom-in">
+                <img src="./fried-rice.webp" alt="Dish 5">
+                <div class="overlay">
+                    <h3>Fried Rice</h3>
+                    <a href="./error.html"><button>Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="dish-card" data-aos="zoom-in">
+                <img src="./paneer.webp" alt="Dish 6">
+                <div class="overlay">
+                    <h3>Paneer Tikka</h3>
+                    <a href="./error.html"><button>Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="dish-card" data-aos="zoom-in">
+                <img src="./wings.webp" alt="Dish 7">
+                <div class="overlay">
+                    <h3>BBQ Wings</h3>
+                    <a href="./error.html"><button>Order Now</button></a>
+                </div>
+            </div>
+
+            <div class="dish-card" data-aos="zoom-in">
+                <img src="./naan.webp" alt="Dish 8">
+                <div class="overlay">
+                    <h3>Garlic Naan</h3>
+                    <a href="./error.html"><button>Order Now</button></a>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="slider-arrow next-btn" onclick="scrollSlider(1)">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </button>
+
+    </div>
+</section>
+
+    <!-- section reserve table -->
+
+    <section class="reservation-section" id="table">
+        <div class="reservation-container">
+
+            <div class="reservation-image" data-aos="zoom-in">
+                <img src="./cocktail.webp" alt="Restaurant">
+            </div>
+
+
+            <div class="reservation-form">
+                <h2 data-aos="fade-up">Order Your Favorite Food</h2>
+
+                <form id="reservationForm">
+
+                    <div class="form-group" data-aos="fade-up">
+                        <input type="text" id="name" placeholder="Your Name">
+                    </div>
+
+                    <div class="form-group" data-aos="fade-up">
+                        <input type="email" id="email" placeholder="Your Email">
+                    </div>
+
+                    <div class="form-group" data-aos="fade-up">
+                        <input type="tel" id="phone" placeholder="Phone Number">
+                    </div>
+
+                    <div class="form-group" data-aos="fade-up">
+                        <input type="date" id="date">
+                    </div>
+
+                    <div class="form-group" data-aos="fade-up">
+                        <input type="time" id="time">
+                    </div>
+
+                    <div class="form-group" data-aos="fade-up">
+                        <select id="guests">
+                            <option value="">Number of Guests</option>
+                            <option>1 Person</option>
+                            <option>2 People</option>
+                            <option>3 People</option>
+                            <option>4 People</option>
+                            <option>5+ People</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" data-aos="fade-up">
+                        <textarea id="message" rows="3" placeholder="Special Request (Optional)"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn" data-aos="fade-up">Order Now</button>
+
+                    <div class="success-message" id="successMessage"></div>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+
+    <script>
+        document.getElementById("reservationForm").addEventListener("submit", function (e) {
+            e.preventDefault();
+
+            let name = document.getElementById("name").value.trim();
+            let email = document.getElementById("email").value.trim();
+            let phone = document.getElementById("phone").value.trim();
+            let date = document.getElementById("date").value;
+            let time = document.getElementById("time").value;
+            let guests = document.getElementById("guests").value;
+
+            if (name === "" || email === "" || phone === "" || date === "" || time === "" || guests === "") {
+                alert("Please fill all required fields!");
+                return;
+            }
+
+            document.getElementById("successMessage").innerHTML =
+                "🎉 Table Reserved Successfully! We will contact you soon.";
+
+            document.getElementById("reservationForm").reset();
+        });
+    </script>
+
+
+    <!-- section offer -->
+
+    <section class="offer-section" id="offer">
+        <div class="offer-content">
+            <h4 data-aos="zoom-in">Upto 25% off</h4>
+            <h1 data-aos="zoom-in">On Italian, Mexican, And Indian Cuisine</h1>
+            <p data-aos="zoom-in">
+                Enjoy delicious flavors crafted by our expert chefs.
+                Experience authentic taste with premium ingredients and
+                a fine dining atmosphere made just for you.
+            </p>
+            <a href="./error.html" class="offer-btn" data-aos="zoom-in">Grab Your Offer</a>
+        </div>
+    </section>
+
+
+    <!-- section unique -->
+
+    <section class="favorite-section">
+
+        <p class="small-title" data-aos="zoom-in">Favorite Items</p>
+        <h2 class="main-title" data-aos="zoom-in">For Unique Party</h2>
+
+
+        <div class="category-buttons">
+            <button class="category" data-category="asian" data-aos="zoom-in">Asian</button>
+            <button class="category" data-category="italian" data-aos="zoom-in">Italian</button>
+            <button class="category" data-category="chinese" data-aos="zoom-in">Chinese</button>
+            <button class="category" data-category="american" data-aos="zoom-in">American</button>
+        </div>
+
+
+        <div class="dishes-container" id="dishesContainer">
+
+        </div>
+
+    </section>
+
+
+    <!-- section image -->
+
+    <section class="scroll-gallery">
+        <div class="scroll-track">
+
+            <img src="alfredo.webp" alt="Gallery image">
+            <img src="carbonara.webp" alt="Gallery image">
+            <img src="fried-rice.webp" alt="Gallery image">
+            <img src="grill.webp" alt="Gallery image">
+            <img src="gnocchi.webp" alt="Gallery image">
+            <img src="lasagna.webp" alt="Gallery image">
+            <img src="naan.webp" alt="Gallery image">
+            <img src="wings.webp" alt="Gallery image">
+            <img src="rolls.webp" alt="Gallery image">
+            <img src="burger.webp" alt="Gallery image">
+            <img src="bun.webp" alt="Gallery image">
+            <img src="milkshake.webp" alt="Gallery image">
+
+
+            <img src="alfredo.webp" alt="Gallery image">
+            <img src="carbonara.webp" alt="Gallery image">
+            <img src="fried-rice.webp" alt="Gallery image">
+            <img src="grill.webp" alt="Gallery image">
+            <img src="gnocchi.webp" alt="Gallery image">
+            <img src="lasagna.webp" alt="Gallery image">
+            <img src="naan.webp" alt="Gallery image">
+            <img src="wings.webp" alt="Gallery image">
+            <img src="rolls.webp" alt="Gallery image">
+            <img src="burger.webp" alt="Gallery image">
+            <img src="bun.webp" alt="Gallery image">
+            <img src="milkshake.webp" alt="Gallery image">
+        </div>
+    </section>
+
+    <!-- section app store -->
+
+    <section class="app-section" id="app">
+        <div class="app-container">
+
+
+            <div class="app-content">
+                <h5 data-aos="zoom-in">Reach Us</h5>
+                <h2 data-aos="zoom-in">Get Our Exciting Food Delivery </h2>
+                <p data-aos="zoom-in">
+                    Enjoy your favorite dishes delivered straight to your doorstep.
+                    Fresh ingredients, hot meals, and quick delivery service.
+                    Order anytime and experience the best taste with just one tap.
+                </p>
+
+                <div class="store-buttons">
+                    <a href="./error.html" data-aos="zoom-in">
+                        <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg"
+                            alt="App Store">
+                    </a>
+                    <a href="./error.html" data-aos="zoom-in">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                            alt="Google Play">
+                    </a>
+                </div>
+            </div>
+
+
+            <div class="app-image" data-aos="zoom-in">
+                <img src="phone.webp" alt="Food App Phone">
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- section events -->
+
+    <section class="news-section">
+        <div class="container">
+
+            <div class="section-title">
+                <h5 data-aos="zoom-in">News And Events</h5>
+                <h2 data-aos="zoom-in">Latest Menu</h2>
+                <p data-aos="zoom-in">
+                    Explore our latest food stories, cooking tips, and Menu updates.
+                    Stay connected with our delicious journey.
+                </p>
+            </div>
+
+            <div class="news-wrapper">
+                <button class="arrow left" onclick="slideLeft()">&#10094;</button>
+
+                <div class="news-slider" id="newsSlider">
+
+
+                    <div class="news-card" data-aos="zoom-in">
+                        <img src="fish.webp" alt="">
+                        <div class="news-content">
+                            <span>Jun 21 | Viyaan</span>
+                            <h3>What are most common food handling mistakes?</h3>
+                            <p>Learn the important safety measures every kitchen must follow.</p>
+                            <a href="./error.html">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card" data-aos="zoom-in">
+                        <img src="dish.webp" alt="">
+                        <div class="news-content">
+                            <span>Mar 9 | Riya</span>
+                            <h3>Explore new dishes and menus with besties</h3>
+                            <p>Discover exciting new flavors crafted by our expert chefs.</p>
+                            <a href="./error.html">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card" data-aos="zoom-in">
+                        <img src="fried-rice.webp" alt="">
+                        <div class="news-content">
+                            <span>Apr 10 | Mathew</span>
+                            <h3>What gives good atmosphere for a restaurant?</h3>
+                            <p>Ambience, lighting and music create memorable dining moments.</p>
+                            <a href="./error.html">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card" data-aos="zoom-in">
+                        <img src="grill.webp" alt="">
+                        <div class="news-content">
+                            <span>Jun 30 | John</span>
+                            <h3>The ultimate guide to cook international style foods</h3>
+                            <p>Master global cuisines with our professional tips.</p>
+                            <a href="./error.html">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card" data-aos="zoom-in">
+                        <img src="soup.webp" alt="">
+                        <div class="news-content">
+                            <span>Jun 30 | Viky</span>
+                            <h3>How to learn advanced cooking techniques</h3>
+                            <p>Upgrade your culinary skills like a professional chef.</p>
+                            <a href="./error.html">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card" data-aos="zoom-in">
+                        <img src="rolls.webp" alt="">
+                        <div class="news-content">
+                            <span>Dec 15 | Priya</span>
+                            <h3>The health benefits of eating Italian food</h3>
+                            <p>Italian cuisine offers both flavor and nutrition.</p>
+                            <a href="./error.html">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card" data-aos="zoom-in">
+                        <img src="prawn.webp" alt="">
+                        <div class="news-content">
+                            <span>Sep 25 | Arjun</span>
+                            <h3>How prawn pasta is made & is it good for kids?</h3>
+                            <p>Step-by-step recipe and nutrition facts explained.</p>
+                            <a href="./error.html">Read More</a>
+                        </div>
+                    </div>
+
+                    <div class="news-card" data-aos="zoom-in">
+                        <img src="pizza.webp" alt="">
+                        <div class="news-content">
+                            <span>Dec 9 | Kavin</span>
+                            <h3>10 Classic and simple meat lasagna recipes</h3>
+                            <p>Traditional Italian recipes you can try at home.</p>
+                            <a href="./error.html">Read More</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="arrow right" onclick="slideRight()">&#10095;</button>
+            </div>
+
+        </div>
+    </section>
+
+    <script>
+        const newsSlider = document.getElementById("newsSlider");
+
+        function slideRight() {
+            const cardWidth = newsSlider.querySelector(".news-card").offsetWidth + 30;
+            newsSlider.scrollBy({
+                left: cardWidth,
+                behavior: "smooth"
+            });
+        }
+
+        function slideLeft() {
+            const cardWidth = newsSlider.querySelector(".news-card").offsetWidth + 30;
+            newsSlider.scrollBy({
+                left: -cardWidth,
+                behavior: "smooth"
+            });
+        }
+    </script>
+
+    <!-- section review -->
+
+    <section class="review-section">
+        <div class="review-container">
+
+            <h5 data-aos="zoom-in">Customer Reviews</h5>
+            <h2 data-aos="zoom-in">What Our Guests Say</h2>
+
+            <div class="review-slider" id="reviewSlider">
+
+
+                <div class="review-card">
+                    <p>“The food was absolutely amazing from start to finish.
+                        The chicken was perfectly cooked, juicy, and full of flavor.
+                        You can really taste the freshness in every bite.
+                        Highly recommended for spice lovers!”</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>Priya Sharma</h4>
+                </div>
+
+
+                <div class="review-card">
+                    <p>“I ordered the hot & spicy chicken combo and it exceeded my expectations.
+                        The portion size was generous and worth the price.
+                        Delivery was quick and the food arrived hot.
+                        Definitely ordering again soon!”</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>Rahul Verma</h4>
+                </div>
+
+
+                <div class="review-card">
+                    <p>“This place never disappoints.
+                        The flavors are bold, authentic, and perfectly balanced.
+                        The ambiance is cozy and welcoming.
+                        A great spot for family dinners and casual hangouts.”</p>
+                    <div class="stars">★★★★☆</div>
+                    <h4>Anjali Menon</h4>
+                </div>
+
+
+                <div class="review-card">
+                    <p>“One of the best dining experiences I've had recently.
+                        The spices were blended perfectly without being overpowering.
+                        Customer service was friendly and attentive.
+                        Loved every single bite!”</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>Arun Kumar</h4>
+                </div>
+
+
+                <div class="review-card">
+                    <p>“The crispy texture on the outside and juicy inside was just perfect.
+                        You can tell they use high-quality ingredients.
+                        Everything tasted fresh and well-prepared.
+                        A must-visit restaurant for food lovers.”</p>
+                    <div class="stars">★★★★☆</div>
+                    <h4>Sneha Reddy</h4>
+                </div>
+
+
+                <div class="review-card">
+                    <p>“I'm very impressed with the quality and taste.
+                        The menu offers a great variety of spicy dishes.
+                        The staff was polite and helpful throughout our visit.
+                        Will surely recommend this place to my friends.”</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>Karthik Raj</h4>
+                </div>
+
+
+                <div class="review-card">
+                    <p>“From ordering to delivery, everything was smooth.
+                        The packaging kept the food warm and fresh.
+                        The flavors were rich and satisfying.
+                        Truly a five-star experience!”</p>
+                    <div class="stars">★★★★☆</div>
+                    <h4>Divya Nair</h4>
+                </div>
+
+
+                <div class="review-card">
+                    <p>“The perfect place if you love bold and spicy flavors.
+                        Every dish we tried was cooked to perfection.
+                        The presentation was also beautiful.
+                        Can't wait to visit again!”</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>Vikram Singh</h4>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- section footer -->
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="subscribe-section">
+                <h3 data-aos="zoom-in"><i class="fas fa-envelope"></i> Stay Updated with Our Latest Offers</h3>
+                <p data-aos="zoom-in">Subscribe to our newsletter for exclusive recipes, events, and special discounts.
+                </p>
+                <form class="subscribe-form" onsubmit="return false;" data-aos="zoom-in">
+                    <input type="email" placeholder="Enter your email address" required>
+                   <a href="./error.html" class="offer-btn" data-aos="zoom-in">Subscribe</a>
+                </form>
+            </div>
+
+
+            <div class="footer-content">
+                <div class="footer-column">
+                    <a href=""><img src="logo-removebg-preview.webp" alt=""></a>
+                    <p class="para">Discover authentic flavors at our family-owned restaurant, serving Chennai's finest
+                        cuisine since 2010.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="./index.html">Home</a></li>
+                        <li><a href="./about.html">About</a></li>
+                        <li><a href="./menu.html">Menu</a></li>
+                        <li><a href="./blog.html">Blog</a></li>
+                        <li><a href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>More</h4>
+                    <ul>
+                        <li><a href="./index.html#dish">Popular Dish</a></li>
+                        <li><a href="./index.html#offer">Offer</a></li>
+                        <li><a href="./index.html#table">Reserve Table</a></li>
+                        <li><a href="./about.html#history">History</a></li>
+                        <li><a href="./index.html#app">Get App</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4><i class="fas fa-phone"></i> Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> Chennai, Tamil Nadu, India</p>
+                        <p><i class="fas fa-phone"></i> +91 12345 67890</p>
+                        <p><i class="fas fa-envelope"></i> stackly@restaurant.com</p>
+                    </div>
+                    <div class="social-icons">
+                        <a href="./error.html"><i class="fab fa-facebook-f"></i></a>
+                        <a href="./error.html"><i class="fab fa-instagram"></i></a>
+                        <a href="./error.html"><i class="fab fa-twitter"></i></a>
+                        <a href="./error.html"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="logo-section">
+                <p>&copy; 2026 Stackly Restaurant. All rights reserved.</i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const reviewSlider = document.getElementById("reviewSlider");
+        const totalSlides = reviewSlider.children.length;
+
+        let reviewIndex = 0;
+
+        function showReview() {
+            reviewSlider.style.transform = `translateX(-${reviewIndex * 100}%)`;
+        }
+
+        setInterval(() => {
+            reviewIndex++;
+            if (reviewIndex >= totalSlides) {
+                reviewIndex = 0;
+            }
+            showReview();
+        }, 3000);
+    </script>
+
+
+
+
+
+    <script>
+        const dishesData = {
+            asian: [
+                { name: "Sushi Rolls", desc: "Fresh salmon sushi rolls.", img: "rolls.webp" },
+                { name: "Pad Thai", desc: "Thai stir fried noodles.", img: "soup.webp" },
+                { name: "Ramen", desc: "Japanese noodle soup.", img: "ramen.webp" },
+                { name: "Dumplings", desc: "Steamed chicken dumplings.", img: "dump.webp" },
+                { name: "Teriyaki Chicken", desc: "Sweet soy glazed chicken.", img: "teriyaki.webp" },
+                { name: "Kimchi Rice", desc: "Korean spicy rice.", img: "kimchi.webp" },
+                { name: "Fried Rice", desc: "Classic egg fried rice.", img: "fried-rice.webp" },
+                { name: "Spring Rolls", desc: "Crispy vegetable rolls.", img: "spring.webp" }
+            ],
+            italian: [
+                { name: "Margherita Pizza", desc: "Classic Italian pizza.", img: "pizza.webp" },
+                { name: "Pasta Alfredo", desc: "Creamy white sauce pasta.", img: "alfredo.webp" },
+                { name: "Lasagna", desc: "Layered pasta delight.", img: "lasagna.webp" },
+                { name: "Risotto", desc: "Creamy rice dish.", img: "risotto.webp" },
+                { name: "Bruschetta", desc: "Grilled bread starter.", img: "bruschetta.webp" },
+                { name: "Carbonara", desc: "Egg & cheese pasta.", img: "carbonara.webp" },
+                { name: "Tiramisu", desc: "Coffee flavored dessert.", img: "tiramisu.webp" },
+                { name: "Gnocchi", desc: "Soft potato pasta.", img: "gnocchi.webp" }
+            ],
+            chinese: [
+                { name: "Kung Pao Chicken", desc: "Spicy Sichuan dish.", img: "kung.webp" },
+                { name: "Sweet & Sour Pork", desc: "Tangy pork dish.", img: "pork.webp" },
+                { name: "Chow Mein", desc: "Stir fried noodles.", img: "mein.webp" },
+                { name: "Spring Rolls", desc: "Crispy rolls.", img: "rolls.webp" },
+                { name: "Mapo Tofu", desc: "Spicy tofu dish.", img: "tofu.webp" },
+                { name: "Fried Dumplings", desc: "Pan fried dumplings.", img: "dump.webp" },
+                { name: "Hot & Sour Soup", desc: "Spicy soup.", img: "soup.webp" },
+                { name: "Peking Duck", desc: "Roasted duck slices.", img: "duck.webp" }
+            ],
+            american: [
+                { name: "Cheeseburger", desc: "Classic beef burger.", img: "burger.webp" },
+                { name: "BBQ Ribs", desc: "Smoky pork ribs.", img: "wings.webp" },
+                { name: "Fried Chicken", desc: "Crispy chicken.", img: "grill.webp" },
+                { name: "Hot Dog", desc: "Grilled sausage bun.", img: "bun.webp" },
+                { name: "Mac & Cheese", desc: "Creamy pasta.", img: "pasta.webp" },
+                { name: "Pancakes", desc: "Fluffy breakfast.", img: "pancake.webp" },
+                { name: "Steak", desc: "Juicy grilled steak.", img: "steak.webp" },
+                { name: "Milkshake", desc: "Thick chocolate shake.", img: "milkshake.webp" }
+            ]
+        };
+
+        const buttons = document.querySelectorAll(".category");
+        const container = document.getElementById("dishesContainer");
+
+        // Load dishes
+        function loadDishes(category) {
+            container.innerHTML = "";
+            dishesData[category].forEach(dish => {
+                container.innerHTML += `
+            <div class="dish-item">
+                <div class="dish-text">
+                    <h4>${dish.name}</h4>
+                    <p>${dish.desc}</p>
+                </div>
+                <div class="dish-img">
+                    <img src="${dish.img}" alt="${dish.name}">
+                </div>
+            </div>
+        `;
+            });
+        }
+
+        // Default load
+        loadDishes("asian");
+
+        // Button click
+        buttons.forEach(btn => {
+            btn.addEventListener("click", () => {
+                document.querySelector(".active").classList.remove("active");
+                btn.classList.add("active");
+                loadDishes(btn.dataset.category);
+            });
+        });
+    </script>
+
+
+
+
+    <script>
+        const slider = document.querySelector(".hero-slider");
+        const slides = document.querySelectorAll(".slide");
+        const dots = document.querySelectorAll(".dot");
+
+        let index = 0;
+        let startX = 0;
+        let autoSlideInterval;
+
+        // Update Slide
+        function updateSlide() {
+            slider.style.transform = `translateX(-${index * 100}%)`;
+            dots.forEach(dot => dot.classList.remove("active"));
+            dots[index].classList.add("active");
+        }
+
+        // Dot Click
+        dots.forEach((dot, i) => {
+            dot.addEventListener("click", () => {
+                index = i;
+                updateSlide();
+                resetAutoSlide();
+            });
+        });
+
+        // Swipe Support
+        slider.addEventListener("touchstart", e => {
+            startX = e.touches[0].clientX;
+        });
+
+        slider.addEventListener("touchend", e => {
+            let endX = e.changedTouches[0].clientX;
+            handleSwipe(endX);
+        });
+
+        function handleSwipe(endX) {
+            if (startX - endX > 50) {
+                index = (index + 1) % slides.length;
+            } else if (endX - startX > 50) {
+                index = (index - 1 + slides.length) % slides.length;
+            }
+            updateSlide();
+            resetAutoSlide();
+        }
+
+        // Slower Auto Slide (8 seconds)
+        function startAutoSlide() {
+            autoSlideInterval = setInterval(() => {
+                index = (index + 1) % slides.length;
+                updateSlide();
+            }, 8000); // 8 seconds
+        }
+
+        function resetAutoSlide() {
+            clearInterval(autoSlideInterval);
+            startAutoSlide();
+        }
+
+        startAutoSlide();
+    </script>
+
+
+
+    <script>
+        const toggle = document.querySelector(".menu-toggle");
+        const navMenu = document.querySelector(".nav-menu");
+
+        toggle.addEventListener("click", () => {
+            navMenu.classList.toggle("active");
+        });
+    </script>
+
+    <script>
+        // $(document).on('ready', function () {
+        // initialization of aos
+        AOS.init({
+            duration: 650,
+            once: false,
+            mirror: true,
+        });
+
+
+        function scrollSlider(direction) {
+    const container = document.getElementById("popularDishesContainer");
+    
+    // Calculates a clean single step distance: one card width + the CSS layout gaps
+    const firstCard = container.querySelector(".dish-card");
+    if (firstCard) {
+        const cardStepWidth = firstCard.clientWidth + 20; 
+        
+        container.scrollBy({
+            left: direction * cardStepWidth,
+            behavior: "smooth"
+        });
+    }
+}
+    </script>
+
+</body>
+
+</html>

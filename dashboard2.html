@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant</title>
+  <link rel="stylesheet" href="./dashboard2.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="../../assets/vendor/aos/dist/aos.css" />
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"
+      integrity="sha512-A7AYk1fGKX6S2SsHywmPkrnzTZHrgiVT7GcQkLGDe2ev0aWb8zejytzS8wjo7PGEXKqJOrjQ4oORtnimIRZBtw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+      integrity="sha512-1cK78a1o+ht2JcaW6g8OXYwqpev9+6GqOkz9xmBN9iUUhIndKtxwILGWYOSibOKjLsEdjyjZvYDq/cZwNeak0w=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+</head>
+
+<body>
+
+  <!-- Header -->
+    <header class="navbar">
+        <div class="nav-container">
+
+            <div class="logo">
+                <a href=""><img src="logo-removebg-preview.webp" alt=" Logo"></a>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="./home2.html">Home</a></li>
+                    <li><a href="./about2.html">About</a></li>
+                    <li><a href="./menu2.html">Menu</a></li>
+                    <li><a href="./blog2.html">Blog</a></li>
+                    
+                    <li><a href="./contact2.html">Contact</a></li>
+                    <div class="nav-btn">
+                        <a href="./login2.html" class="login-btn">Login</a>
+                    </div>
+
+                </ul>
+            </nav>
+
+
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+    </header>
+
+  <div class="dashboard">
+
+    <h1 data-aos="zoom-in">Restaurant Performance Dashboard</h1>
+
+    <!-- ===== KPI CARDS ===== -->
+    <div class="kpi-container">
+
+      <div class="kpi-card" data-aos="zoom-in">
+        <h3>Total Order Served</h3>
+        <h2>1,245</h2>
+        <p class="positive">+12% This Month</p>
+      </div>
+
+      <div class="kpi-card" data-aos="zoom-in">
+        <h3>Total Revenue</h3>
+        <h2>₹86 Lakh</h2>
+        <p class="positive">+18% Growth</p>
+      </div>
+
+      <div class="kpi-card" data-aos="zoom-in">
+        <h3>Active Menu Item</h3>
+        <h2>320</h2>
+        <p class="neutral">Stable</p>
+      </div>
+
+      <div class="kpi-card" data-aos="zoom-in">
+        <h3>New Reservation</h3>
+        <h2>540</h2>
+        <p class="negative">-3% This Week</p>
+      </div>
+
+    </div>
+
+    <!-- ===== CHART SECTION ===== -->
+    <div class="charts-container">
+
+      <div class="chart-box" data-aos="zoom-in">
+        <h3>Monthly Orders</h3>
+        <canvas id="salesChart"></canvas>
+      </div>
+
+      <div class="chart-box" data-aos="zoom-in">
+        <h3>Menu Category Distribution</h3>
+        <canvas id="typeChart"></canvas>
+      </div>
+
+    </div>
+
+    <div class="charts-container">
+
+      <div class="chart-box full" data-aos="zoom-in">
+        <h3>Monthly Revenue (in Lakhs)</h3>
+        <canvas id="revenueChart"></canvas>
+      </div>
+
+    </div>
+
+    <!-- ===== TABLE ===== -->
+    <div class="table-section" data-aos="zoom-in" >
+      <h3>Recent Orders</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Dish</th>
+            <th>Table/Location</th>
+            <th>Price</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Grill Chicken</td>
+            <td>Table</td>
+            <td>₹750</td>
+            <td class="sold">Served</td>
+          </tr>
+          <tr>
+            <td>Pasta Alfredo</td>
+            <td>Table 8</td>
+            <td>₹450</td>
+            <td class="pending">Pending</td>
+          </tr>
+          <tr>
+            <td>Margherita Pizza</td>
+            <td>Table 2</td>
+            <td>₹350</td>
+            <td class="sold">Served</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+<footer class="footer">
+
+        <div class="footer-container">
+
+           
+            <div class="footer-col">
+                <a href=""><div class="image"><img src="logo-removebg-preview.webp" alt=""></div></a>
+                <p>
+                    Experience authentic flavors, fresh ingredients, and a warm
+                    atmosphere. We serve happiness with every plate.
+                </p>
+
+                <div class="social-icons">
+                    <a href="./error2.html"><i class="fab fa-facebook-f"></i></a>
+                    <a href="./error2.html"><i class="fab fa-instagram"></i></a>
+                    <a href="./error2.html"><i class="fab fa-twitter"></i></a>
+                    <a href="./error2.html"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+
+            
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="./home2.html">Home</a></li>
+                    <li><a href="./about2.html">About</a></li>
+                    <li><a href="./menu2.html">Menu</a></li>
+                    <li><a href="./blog2.html">Blog</a></li>
+                    <li><a href="./contact2.html">Contact</a></li>
+                </ul>
+            </div>
+
+          
+            <div class="footer-col">
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="./about2.html#dine">Dine In</a></li>
+                    <li><a href="./about2.html#online">Online Order</a></li>
+                    <li><a href="./about2.html#home">Home Delivery</a></li>
+                    <li><a href="./home2.html#test">Testimonials</a></li>
+                    <li><a href="./home2.html#private">Private Events</a></li>
+                </ul>
+            </div>
+
+           
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p><strong>Address:</strong> 123 Food Street, Salem</p>
+                <p><strong>Phone:</strong> +91 98765 43210</p>
+                <p><strong>Email:</strong> info@cozyspice.com</p>
+
+                <h4 class="mt">Opening Hours</h4>
+                <p>Mon - Fri: 10:00 AM - 10:00 PM</p>
+                <p>Sat - Sun: 11:00 AM - 11:30 PM</p>
+            </div>
+
+          
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get special offers & updates.</p>
+                <form class="footer-newsletter">
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+
+        </div>
+
+        
+        <div class="footer-bottom">
+            <p>© 2026 Cozy Spice House. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+ 
+
+  <script>
+    /* Sales Chart */
+    new Chart(document.getElementById("salesChart"), {
+      type: "line",
+      data: {
+        labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+        datasets: [{
+          label: "Monthly Orders",
+          data: [120, 150, 180, 140, 200, 220],
+          borderColor: "#3b82f6",
+          backgroundColor: "rgba(59,130,246,0.2)",
+          fill: true,
+          tension: 0.4
+        }]
+      }
+    });
+
+    /* Property Type Chart */
+    new Chart(document.getElementById("typeChart"), {
+      type: "doughnut",
+      data: {
+        labels: ["Grill", "Fried Rice", "Fish Fry", "Soup"],
+        datasets: [{
+          data: [45, 25, 20, 10],
+          backgroundColor: ["#3b82f6", "#10b981", "#f59e0b", "#ef4444"]
+        }]
+      }
+    });
+
+    /* Revenue Chart */
+    new Chart(document.getElementById("revenueChart"), {
+      type: "bar",
+      data: {
+        labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+        datasets: [{
+          label: "Orders Lakhs",
+          data: [4.3, 2.6, 2.9, 3.1, 3.8, 3.5],
+          backgroundColor: "#fa0404"
+        }]
+      }
+    });
+  </script>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const navMenu = document.getElementById("navMenu");
+    const dropdown = document.querySelector(".dropdown");
+
+    hamburger.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+
+    dropdown.addEventListener("click", () => {
+      dropdown.classList.toggle("active");
+    });
+  </script>
+
+  <script>
+      // $(document).on('ready', function () {
+      // initialization of aos
+      AOS.init({
+        duration: 650,
+         once: false,
+        mirror:true,
+      });
+    </script>
+
+</body>
+
+</html>
